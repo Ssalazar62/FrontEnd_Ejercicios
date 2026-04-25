@@ -1,19 +1,78 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #d9f1f7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
 .contenedor {
-    width: 800px;
-    margin: 0 auto;
+    background: rgb(255, 239, 239);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
     text-align: center;
     display: flex;
+    flex-direction: column; 
+    width: 350px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 42px;
 }
 
 #numero {
-    color: blue;
-    font-size: 60px;
+    font-size: 80px;
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    transition: all 0.3s ease;
 }
 
 button {
-    font-size: 20px;
-    padding: 10px 20px;
-    margin: 10px;
+    padding: 12px;
+    margin: 5px 0;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+
+button:nth-of-type(1) { 
+    background-color: #27ae60;
+    color: white;
+}
+
+button:nth-of-type(2) {
+    background-color: #e67e22;
+    color: white;
+}
+
+button:nth-of-type(3) {
+    background-color: #7f8c8d;
+    color: white;
+}
+
+button:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
 }
 
      
